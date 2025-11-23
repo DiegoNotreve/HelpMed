@@ -1,0 +1,689 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+        }
+
+      
+
+     /* Paleta de Cores */
+:root {
+   --cor-primaria: #008080; /* NOVO: Verde Esmeralda (Alternativa para Saúde) */
+    --cor-secundaria: #005f5f; /* NOVO: Verde Esmeralda mais escuro para hover */
+    --cor-fundo: #f8f9fa; /* Fundo leve */
+    --cor-texto: #343a40; /* Preto suave para leitura */
+    --cor-generico: #ffc107; /* Amarelo */
+    --cor-similar: #4a76e8; /* Azul-ciano */
+    --cor-referencia: #6c757d; /* Cinza */
+    --sombra-card: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+body {
+    background-image: url('https://www.hivecloud.com.br/wp-content/uploads/2021/04/transporte-de-medicamentos-hivecloud-scaled.jpg');
+    background-size: cover;
+    background-position: center;
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.411); /* Sobreposição branca para melhor legibilidade */
+    color: var(--cor-texto);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+header {
+    /* MUDANÇAS AQUI */
+    background-color: var(--cor-primaria); /* Usa o novo Verde Esmeralda */
+    color: white; /* Mantido branco para alto contraste */
+    width: 100%;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: var(--sombra-card);
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 0 0 5px 0;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+
+header h1 i {
+    margin-right: 10px;
+}
+
+header p {
+    margin: 5px 0;
+    font-size: 1.1em;
+}
+
+/* Seção de Busca e Retenção */
+.card-container {
+    background-color: white;
+    padding: 30px;
+    margin: 30px auto;
+    border-radius: 12px;
+    box-shadow: var(--sombra-card);
+    width: 90%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Estilização da Barra de Busca */
+.card-container > div:first-child {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+input[type="text"] {
+    flex-grow: 1;
+    padding: 12px 15px;
+    border: 2px solid #ced4da;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: var(--cor-primaria);
+    outline: none;
+}
+
+#botao-busca {
+    padding: 12px 25px;
+    background-color: var(--cor-primaria);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+#botao-busca:hover {
+    background-color: var(--cor-secundaria);
+}
+
+#botao-busca:active {
+    transform: scale(0.98);
+}
+
+/* Estilização da Legenda (Retenção) */
+.retencao {
+    padding: 10px 0;
+    border-top: 1px solid #dee2e6;
+}
+
+.retencao ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.retencao li {
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 600;
+    white-space: nowrap; /* Impede quebras de linha */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Cores das Categorias */
+.generico1 {
+    background-color: var(--cor-generico);
+    color: #000;
+}
+
+.similar1 {
+    background-color: var(--cor-similar);
+    color: #000; /* Texto branco para melhor contraste */
+}
+
+.referencia1 {
+    background-color: var(--cor-referencia);
+    color: #000; /* Texto branco para melhor contraste */
+}
+
+/* Media Query para telas menores */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2em;
+    }
+
+    .card-container > div:first-child {
+        flex-direction: column;
+    }
+
+    input[type="text"], #botao-busca {
+        width: 100%;
+        margin-bottom: 5px; /* Espaçamento entre input e botão em mobile */
+    }
+
+    .retencao ul {
+        justify-content: center;
+    }
+}
+
+
+
+        /* LAYOUT PRINCIPAL */
+        .conteudo {
+            display: grid;
+            grid-template-columns: 250px 1fr 250px; 
+            gap: 20px;
+            padding: 0 20px 20px 20px; 
+        }
+
+        /* LISTA ESQUERDA E DIREITA (SINTOMAS/CATEGORIAS) */
+        .lista-esquerda, .lista-direita {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            height: calc(100vh - 120px); 
+            overflow-y: auto;
+        }
+
+        .lista-esquerda h2,
+        .lista-direita h2 {
+            margin-bottom: 15px;
+            color: #008080; 
+            font-size: 1.1em;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 5px;
+        }
+
+        .lista-esquerda ul li,
+        .lista-direita ul li {
+            padding: 10px 5px;
+            border-bottom: 1px dashed #e0e0e0; 
+            list-style: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .lista-esquerda ul li:hover,
+        .lista-direita ul li:hover {
+            background-color: #f0f4ff; 
+            color: #008080;
+        }
+
+        .lista-esquerda ul li:last-child,
+        .lista-direita ul li:last-child {
+            border-bottom: none;
+        }
+
+        .lista-direita::-webkit-scrollbar {
+            width: 8px;
+            
+           
+        }
+        .lista-direita::-webkit-scrollbar-thumb {
+            background-color: #008080;
+            border-radius: 8px;
+        }
+
+        .lista-esquerda::-webkit-scrollbar {
+            width: 8px;
+            
+           
+        }
+        .lista-esquerda::-webkit-scrollbar-thumb {
+            background-color: #008080;
+            border-radius: 8px;
+        }
+
+
+
+
+        /* RESULTADOS (MEIO) */
+        .resultados {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            height: calc(100vh - 120px); 
+            overflow-y: auto;
+        }
+
+        .resultados h2 {
+            margin-bottom: 20px;
+            color: #333333;
+            font-size: 1.5em;
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 5px;
+        }
+
+        .card-item {
+            background: #ffffff;
+            border: 1px solid #e0e0e0; 
+            border-left: 5px solid #008080; 
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 6px;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s;
+        }
+
+        .card-item:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+            transform: translateY(-2px); 
+        }
+
+        .card-item h3 {
+            margin-bottom: 8px;
+            color: #008080; 
+            font-size: 1.3em;
+        }
+
+        .card-item p {
+            margin: 4px 0;
+            font-size: 0.95em;
+        }
+
+        .card-item strong {
+            color: #333333;
+        }
+
+        /* Defina cores específicas para os títulos de acordo com a categoria */
+.referencia {
+    color: #242424 !important; /* Vermelho/Vinculo para Referência (Destaque máximo) */
+}
+
+.generico {
+    color: #e6b800 !important; /* Verde para Genérico (Comum) */
+}
+
+.similar {
+    color: #4a76e8 !important; /* Amarelo/Laranja para Similar (Mediano) */
+}
+
+/* O !important garante que essas cores substituam a cor padrão do h3 no CSS */
+
+::-webkit-scrollbar{
+    color: #008080;
+    width: 12px;
+}
+
+
+
+/* FOOTER */
+
+
+footer.social {
+  width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 400px;
+    background-image: url('https://cdn.prod.website-files.com/647e410aa35e6ce70fed96cd/6745d8d1f8a3a1664e7d9125_como-os-medicamentos-surgiram.jpeg');
+    background-size: cover;
+ background-repeat: no-repeat;
+ background-position: center;
+  box-shadow: inset 0 0 0 2000px #00000099;
+}
+
+footer.social h1 {
+    color: #84d4d4;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-family: "Poppins", sans-serif;
+}
+
+.menu {
+    position: relative;
+    width: 260px;
+    height: 260px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  
+  
+  .menu li {
+    position: absolute;
+    left: 0;
+    list-style: none;
+    transform-origin: 130px;
+    transition: 0.5s;
+    -webkit-transition: 0.5s;
+    -moz-transition: 0.5s;
+    -ms-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition-delay: calc(0.1s * var(--i));
+    transform: rotate(0deg) translateX(100px);
+    -webkit-transform: rotate(0deg) translateX(100px);
+    -moz-transform: rotate(0deg) translateX(100px);
+    -ms-transform: rotate(0deg) translateX(100px);
+    -o-transform: rotate(0deg) translateX(100px);
+  }
+  
+  .menu.active li {
+    transform: rotate(calc(360deg / 8 * var(--i)));
+    -webkit-transform: rotate(calc(360deg / 8 * var(--i)));
+    -moz-transform: rotate(calc(360deg / 8 * var(--i)));
+    -ms-transform: rotate(calc(360deg / 8 * var(--i)));
+    -o-transform: rotate(calc(360deg / 8 * var(--i)));
+  }
+  
+  .menu li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60px;
+    height: 60px;
+    font-size: 1.5em;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    transform: rotate(calc(360deg / -8 * var(--i)));
+    -webkit-transform: rotate(calc(360deg / -8 * var(--i)));
+    -moz-transform: rotate(calc(360deg / -8 * var(--i)));
+    -ms-transform: rotate(calc(360deg / -8 * var(--i)));
+    -o-transform: rotate(calc(360deg / -8 * var(--i)));
+    color: transparent;
+    transition: 1s;
+    -webkit-transition: 1s;
+    -moz-transition: 1s;
+    -ms-transition: 1s;
+    -o-transition: 1s;
+    transition-delay: 0.5s;
+  }
+  
+  .menu.active li a {
+    color: var(--clr);
+  }
+  
+  .menu li a::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 2px;
+    border-radius: 2px;
+    -webkit-border-radius: 2px;
+    -moz-border-radius: 2px;
+    -ms-border-radius: 2px;
+    -o-border-radius: 2px;
+    background: var(--clr);
+    transform: rotate(calc(var(--i) * 90deg)) translate(0, 25px);
+    -webkit-transform: rotate(calc(var(--i) * 90deg)) translate(0, 25px);
+    -moz-transform: rotate(calc(var(--i) * 90deg)) translate(0, 25px);
+    -ms-transform: rotate(calc(var(--i) * 90deg)) translate(0, 25px);
+    -o-transform: rotate(calc(var(--i) * 90deg)) translate(0, 25px);
+    transition: height 0.5s, width 0.5s, transform 0.5s;
+    -webkit-transition: height 0.5s, width 0.5s, transform 0.5s;
+    -moz-transition: height 0.5s, width 0.5s, transform 0.5s;
+    -ms-transition: height 0.5s, width 0.5s, transform 0.5s;
+    -o-transition: height 0.5s, width 0.5s, transform 0.5s;
+    transition-delay: 0s, 0s, 0s;
+  }
+  
+  .menu.active li a::before {
+    width: 60px;
+    height: 60px;
+    border: 2px solid var(--clr);
+    box-sizing: border-box;
+    background: #090c0e;
+    z-index: -1;
+    transform: rotate(calc(var(--i) * 90deg)) translate(0px, 0px);
+    -webkit-transform: rotate(calc(var(--i) * 90deg)) translate(0px, 0px);
+    -moz-transform: rotate(calc(var(--i) * 90deg)) translate(0px, 0px);
+    -ms-transform: rotate(calc(var(--i) * 90deg)) translate(0px, 0px);
+    -o-transform: rotate(calc(var(--i) * 90deg)) translate(0px, 0px);
+    transition: transform 0.5s, height 0.5s, width 0.5s;
+    -webkit-transition: transform 0.5s, height 0.5s, width 0.5s;
+    -moz-transition: transform 0.5s, height 0.5s, width 0.5s;
+    -ms-transition: transform 0.5s, height 0.5s, width 0.5s;
+    -o-transition: transform 0.5s, height 0.5s, width 0.5s;
+    transition-delay: 1s, 1.5s, 1.5s;
+    rotate: 135deg;
+    
+  }
+  
+  .menu.active li:hover a::before {
+    background: var(--clr);
+    color: #151F28;
+    box-shadow: 0 0 10px var(--clr), 0 0 30px var(--clr), 0 0 50px var(--clr);
+  }
+  
+  .menu li a::after {
+    content: "";
+    position: absolute;
+    left: 50px;
+    width: 20px;
+    height: 2px;
+    background: var(--clr);
+    z-index: -2;
+    transform: rotate(calc(var(--i) * 0deg)) translate(15px, 0px);
+    -webkit-transform: rotate(calc(var(--i) * 0deg)) translate(15px, 0px);
+    -moz-transform: rotate(calc(var(--i) * 0deg)) translate(15px, 0px);
+    -ms-transform: rotate(calc(var(--i) * 0deg)) translate(15px, 0px);
+    -o-transform: rotate(calc(var(--i) * 0deg)) translate(15px, 0px);
+    transition: 0.5s;
+    -webkit-transition: 0.5s;
+    -moz-transition: 0.5s;
+    -ms-transition: 0.5s;
+    -o-transition: 0.5s;
+    transition-delay: 0.5s;
+  }
+  
+  .menu.active li a::after {
+    left: 10px;
+    width: 40px;
+    transform: rotate(calc(var(--i) * 45deg)) translate(50px, 0px);
+    -webkit-transform: rotate(calc(var(--i) * 45deg)) translate(50px, 0px);
+    -moz-transform: rotate(calc(var(--i) * 45deg)) translate(50px, 0px);
+    -ms-transform: rotate(calc(var(--i) * 45deg)) translate(50px, 0px);
+    -o-transform: rotate(calc(var(--i) * 45deg)) translate(50px, 0px);
+    transition-delay: 0.5s;
+  }
+  
+  .menu.active li:hover a i {
+    position: relative;
+    color: #000000;
+    z-index: 1000000;
+  }
+  
+  .menuToggle {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+    cursor: pointer;
+    font-size: 2rem;
+    transition: transform 1.5s;
+    -webkit-transition: transform 1.5s;
+    -moz-transition: transform 1.5s;
+    -ms-transition: transform 1.5s;
+    -o-transition: transform 1.5s;
+  }
+  
+  .menu.active .menuToggle {
+    transform: rotate(315deg);
+    -webkit-transform: rotate(315deg);
+    -moz-transform: rotate(315deg);
+    -ms-transform: rotate(315deg);
+    -o-transform: rotate(315deg);
+  }
+
+
+
+ footer .botoes-redes ul {
+    display: flex; /* Define o layout flexbox */
+    justify-content: center; /* Espaçamento igual entre os itens */
+    padding: 0; /* Remove o padding padrão da <ul> */
+    margin: 0; /* Remove margens padrão */
+    list-style: none; /* Remove os marcadores da lista */
+    gap: 20px;
+    color: #fff;
+  }
+  .botoes-redes li {
+    background-color: #008080;
+    padding: 5px 10px;
+    border-radius: 20px;
+  }
+ 
+
+
+  @media (max-width: 1024px) {
+    /* Ajusta o layout principal para telas de tablets na horizontal */
+    .conteudo {
+        grid-template-columns: 200px 1fr 200px; /* Reduz as colunas laterais */
+    }
+
+    /* Reduz o tamanho das fontes dos títulos no header */
+    header h1 {
+        font-size: 2.2em;
+    }
+}
+
+  @media screen and (max-width: 768px) {
+    /* ** LAYOUT PRINCIPAL (CONTEÚDO) ** */
+    .conteudo {
+        /* Muda de 3 colunas para empilhamento vertical */
+        grid-template-columns: 1fr; /* Apenas 1 coluna */
+        gap: 15px; /* Reduz o espaçamento */
+        padding: 0 15px 15px 15px; /* Reduz o padding lateral */
+    }
+    
+    /* Faz as listas laterais se encaixarem no conteúdo padrão */
+    .lista-esquerda, .lista-direita, .resultados {
+        /* Altura adaptável, permitindo que os elementos empilhados definam a altura */
+        height: auto; 
+        max-height: 40vh; /* Define uma altura máxima para que a rolagem interna funcione bem em mobile */
+        overflow-y: auto;
+    }
+
+    /* ** HEADER ** */
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    header p {
+        font-size: 1em;
+    }
+
+    /* ** CARD CONTAINER (BUSCA) ** */
+    .card-container {
+        padding: 20px 15px;
+        margin: 20px auto;
+        width: 95%; /* Ocupa mais largura */
+    }
+
+    /* ** RODAPÉ (FOOTER) ** */
+    footer.social {
+        height: auto; /* Altura automática */
+        padding: 30px 15px;
+    }
+    
+    footer.social h1 {
+        font-size: 2em;
+        text-align: center;
+    }
+
+   
+
+    /* Garante que os botões de redes sociais fiquem visíveis e bem espaçados */
+    footer .botoes-redes ul {
+        flex-wrap: wrap; 
+        gap: 15px;
+    }
+    footer .botoes-redes ul {
+      margin-top: 20px;
+  }
+
+   footer .social h1 {
+        font-size: 1.5em;
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 480px) {
+    /* ** LAYOUT PRINCIPAL (CONTEÚDO) ** */
+    .conteudo {
+        padding: 0 10px 10px 10px;
+    }
+
+    .lista-esquerda h2,
+    .lista-direita h2 {
+        font-size: 1em; /* Reduz o tamanho do título das listas */
+    }
+    
+    /* ** LISTA DE CATEGORIAS (LEGENDA) ** */
+    .retencao ul {
+        /* Força a quebra de linha para que os itens não fiquem muito estreitos */
+        flex-direction: column; 
+        align-items: center;
+    }
+
+    .retencao li {
+        width: 80%; /* Ocupa a maior parte da largura */
+        text-align: center;
+        margin-bottom: 5px;
+    }
+    
+    /* ** CARD-ITEM (RESULTADOS) ** */
+    .card-item h3 {
+        font-size: 1.2em; 
+    }
+
+    .card-item p {
+        font-size: 0.9em; 
+    }
+
+    footer .social h1 {
+        font-size: 1.5em;
+        text-align: center;
+    }
+}
+
+  @media screen and (max-width: 425px) {
+    footer .botoes-redes ul {
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    
+  }
+
+  @media screen and (max-width: 390px) {
+    footer .botoes-redes ul {
+      margin-top: 15px;
+      gap: 10px;
+    }
+
+    .resultados h2 {
+        font-size: 1.2em;
+        text-align: center;
+    }
+    
+  }

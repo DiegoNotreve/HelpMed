@@ -1,0 +1,942 @@
+[
+  {
+    "nome": "AAS (Ácido Acetilsalicílico)",
+    "descricao": "Utilizado em baixas doses como antiagregante plaquetário para prevenção cardiovascular.",
+    "categoria": "Referência",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Prevenção de eventos cardiovasculares (Infarto, AVC)",
+      "Dor (Leve a moderada)",
+      "Febre"
+    ]
+  },
+  {
+    "nome": "AAS Infantil",
+    "descricao": "Ácido Acetilsalicílico em baixa dose (81mg a 100mg), usado como antiagregante plaquetário para prevenção cardiovascular em adultos ou como analgésico/antitérmico infantil (em dosagem correta).",
+    "categoria": "Genérico",
+    "tipo": "Comprimido Mastigável",
+    "sintomas_indicacao": [
+      "Prevenção de eventos cardiovasculares (Adultos)",
+      "Dor (Leve)",
+      "Febre"
+    ]
+  },
+  {
+    "nome": "Aerolin (Salbutamol)",
+    "descricao": "Broncodilatador de curta ação, usado para alívio imediato dos sintomas da asma, DPOC e broncoespasmo.",
+    "categoria": "Referência",
+    "tipo": "Aerossol Inalatório",
+    "sintomas_indicacao": [
+      "Crise de Asma (Falta de ar, Chiado)",
+      "Broncoespasmo"
+    ]
+  },
+  {
+    "nome": "AirClara (Budesonida)",
+    "descricao": "Corticosteroide inalatório usado para controle da inflamação crônica na asma, rinite e DPOC.",
+    "categoria": "Similar",
+    "tipo": "Spray Nasal, Suspensão para Nebulização",
+    "sintomas_indicacao": [
+      "Rinite Alérgica (Espirros, Coriza)",
+      "Inflamação Crônica da Asma",
+      "Pólipo Nasal"
+    ]
+  },
+  {
+    "nome": "Allegra (Fexofenadina)",
+    "descricao": "Anti-histamínico (antialérgico) de segunda geração, que não causa sonolência, usado para tratar rinite e urticária.",
+    "categoria": "Referência",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Rinite Alérgica (Espirros, Coriza)",
+      "Urticária (Coceira e Placas na Pele)"
+    ]
+  },
+  {
+    "nome": "Amlodipino",
+    "descricao": "Bloqueador dos canais de cálcio de longa ação, usado para hipertensão e angina.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Hipertensão Arterial (Pressão Alta)",
+      "Angina (Dor no peito)"
+    ]
+  },
+  {
+    "nome": "Amitriptilina",
+    "descricao": "Antidepressivo tricíclico, usado para depressão, dor crônica e prevenção de enxaqueca. (Controlado C1).",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Depressão",
+      "Dor Crônica",
+      "Enxaqueca (Prevenção)"
+    ]
+  },
+  {
+    "nome": "Amoxicilina",
+    "descricao": "Antibiótico do grupo das penicilinas, indicado para diversas infecções bacterianas, como otite, sinusite, amigdalite, infecções respiratórias e urinárias.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Cápsula, Suspensão oral",
+    "sintomas_indicacao": [
+      "Infecções Bacterianas (Otite, Sinusite, Amigdalite, Infecções Respiratórias)"
+    ]
+  },
+  {
+    "nome": "Atenolol",
+    "descricao": "Beta-bloqueador usado para tratar hipertensão, angina, arritmias e prevenir infarto. (Controlado C1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Hipertensão Arterial (Pressão Alta)",
+      "Angina (Dor no peito)",
+      "Arritmias"
+    ]
+  },
+  {
+    "nome": "Atorvastatina",
+    "descricao": "Estatina de alta potência usada para reduzir os níveis elevados de colesterol (LDL) e prevenir doenças cardiovasculares.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Colesterol Alto (Hipercolesterolemia)",
+      "Prevenção Cardiovascular"
+    ]
+  },
+  {
+    "nome": "Azitromicina",
+    "descricao": "Antibiótico da classe dos macrolídeos, utilizado no tratamento de infecções bacterianas como sinusite, amigdalite, pneumonia e infecções de pele.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Suspensão oral",
+    "sintomas_indicacao": [
+      "Infecções Bacterianas (Sinusite, Amigdalite, Pneumonia, Infecções de Pele)"
+    ]
+  },
+  {
+    "nome": "Bactrim (Sulfametoxazol + Trimetoprima)",
+    "descricao": "Combinação de dois antimicrobianos, eficaz contra infecções do trato urinário, respiratório e gastrointestinal.",
+    "categoria": "Referência",
+    "tipo": "Comprimido, Suspensão oral",
+    "sintomas_indicacao": [
+      "Infecções Urinárias",
+      "Bronquite",
+      "Infecções Gastrointestinais"
+    ]
+  },
+  {
+    "nome": "Bromoprida",
+    "descricao": "Agente procinético que estimula a motilidade gastrointestinal e é usado como antiemético.",
+    "categoria": "Similar",
+    "tipo": "Comprimido, Gotas",
+    "sintomas_indicacao": [
+      "Náuseas",
+      "Vômitos",
+      "Refluxo Gastroesofágico"
+    ]
+  },
+  {
+    "nome": "Budesonida",
+    "descricao": "Corticosteroide inalatório usado para controle da inflamação crônica na asma e DPOC.",
+    "categoria": "Genérico",
+    "tipo": "Suspensão para Nebulização",
+    "sintomas_indicacao": [
+      "Rinite (Esporros, Coriza)",
+      "Pólipo Nasal",
+      "Inflamação Crônica da Asma"
+    ]
+  },
+  {
+    "nome": "Bupropiona",
+    "descricao": "Antidepressivo e auxiliar na cessação do tabagismo, que atua na recaptação de dopamina e norepinefrina. (Controlado C1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido de Liberação Lenta",
+    "sintomas_indicacao": [
+      "Depressão",
+      "Dependência de Nicotina (Parar de Fumar)"
+    ]
+  },
+  {
+    "nome": "Buscopan",
+    "descricao": "Marca de referência da Butilbrometo de Escopolamina, usada para aliviar cólicas, espasmos e dores abdominais.",
+    "categoria": "Referência",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Cólicas",
+      "Espasmos",
+      "Dores Abdominais"
+    ]
+  },
+  {
+    "nome": "Cefalexina",
+    "descricao": "Antibiótico de primeira geração da classe das Cefalosporinas, usado para infecções de pele e respiratórias.",
+    "categoria": "Genérico",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Infecções Bacterianas (Pele, Respiratórias, Urinárias, Otite)"
+    ]
+  },
+  {
+    "nome": "Cetirizina",
+    "descricao": "Anti-histamínico (antialérgico) de segunda geração, usado para tratar sintomas de rinite alérgica e urticária, com menor risco de sonolência.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Xarope",
+    "sintomas_indicacao": [
+      "Rinite Alérgica (Espirros, Coriza)",
+      "Urticária"
+    ]
+  },
+  {
+    "nome": "Cetoconazol",
+    "descricao": "Antifúngico imidazólico usado para tratar infecções fúngicas da pele, unhas e couro cabeludo.",
+    "categoria": "Genérico",
+    "tipo": "Shampoo, Creme, Comprimido",
+    "sintomas_indicacao": [
+      "Infecções Fúngicas da Pele e Couro Cabeludo (Dermatofitoses, Candidíase)"
+    ]
+  },
+  {
+    "nome": "Cetoprofeno",
+    "descricao": "Anti-inflamatório não esteroidal (AINE) usado para alívio de dor, inflamação e febre, especialmente em casos de dor aguda.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Gel, Supositório",
+    "sintomas_indicacao": [
+      "Dor (Aguda)",
+      "Inflamação",
+      "Febre"
+    ]
+  },
+  {
+    "nome": "Ciclobenzaprina",
+    "descricao": "Relaxante muscular de ação central, usado para alívio de espasmos musculares dolorosos associados a condições musculoesqueléticas agudas. (Controlado C1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Espasmos Musculares",
+      "Dor Muscular Aguda"
+    ]
+  },
+  {
+    "nome": "Ciprofloxacino",
+    "descricao": "Antibiótico de amplo espectro da classe das fluoroquinolonas, usado para diversas infecções bacterianas.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Infecções Bacterianas (principalmente Urinárias, Respiratórias, Gastrointestinais)"
+    ]
+  },
+  {
+    "nome": "Citalopram",
+    "descricao": "Antidepressivo da classe dos Inibidores Seletivos da Recaptação de Serotonina (ISRS), usado para depressão e transtorno do pânico. (Controlado C1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Depressão",
+      "Transtorno do Pânico"
+    ]
+  },
+  {
+    "nome": "Clavulanato de Potássio",
+    "descricao": "Geralmente combinado com Amoxicilina, é um inibidor de beta-lactamase que protege o antibiótico da degradação bacteriana.",
+    "categoria": "Similar",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Infecções Bacterianas Resistentes"
+    ]
+  },
+  {
+    "nome": "Clindamicina",
+    "descricao": "Antibiótico da classe das Lincosamidas, eficaz contra bactérias anaeróbicas e infecções dermatológicas.",
+    "categoria": "Similar",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Infecções Bacterianas (Pele, Tecidos Moles, Ginecológicas, Odontológicas)"
+    ]
+  },
+  {
+    "nome": "Clonazepam",
+    "descricao": "Benzodiazepínico usado para tratar transtornos de ansiedade, epilepsia e ataques de pânico. (Controlado C1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Gotas",
+    "sintomas_indicacao": [
+      "Transtornos de Ansiedade",
+      "Crises Epilépticas (Convulsões)",
+      "Transtorno do Pânico"
+    ]
+  },
+  {
+    "nome": "Codeína",
+    "descricao": "Analgésico opioide fraco e antitussígeno. Usado frequentemente em combinação com paracetamol (Tylex). (Controlado A3/B1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Dor (Moderada)",
+      "Tosse Seca Persistente"
+    ]
+  },
+  {
+    "nome": "Colecalciferol",
+    "descricao": "Vitamina D3, usada para suplementação e tratamento de deficiência de vitamina D.",
+    "categoria": "Genérico",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Deficiência de Vitamina D"
+    ]
+  },
+  {
+    "nome": "Dexametasona",
+    "descricao": "Potente corticosteroide com alta atividade anti-inflamatória e imunossupressora, usado em diversas condições agudas.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Injeção",
+    "sintomas_indicacao": [
+      "Inflamação Aguda",
+      "Reações Alérgicas Graves",
+      "Edema Cerebral"
+    ]
+  },
+  {
+    "nome": "Diazepam",
+    "descricao": "Benzodiazepínico com ação ansiolítica, sedativa, miorrelaxante e anticonvulsivante. (Controlado B1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Ansiedade",
+      "Espasmos Musculares",
+      "Convulsões"
+    ]
+  },
+  {
+    "nome": "Diclofenaco",
+    "descricao": "Anti-inflamatório não esteroidal (AINE) potente, usado para tratar dor, febre e inflamação, especialmente em condições musculoesqueléticas.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Gel, Injetável",
+    "sintomas_indicacao": [
+      "Dor (Muscular, Articular)",
+      "Inflamação",
+      "Febre"
+    ]
+  },
+  {
+    "nome": "Digoxina",
+    "descricao": "Glicosídeo cardíaco usado para insuficiência cardíaca congestiva e controle de certas arritmias.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Insuficiência Cardíaca Congestiva (Falta de ar, Edema)",
+      "Arritmias Cardíacas"
+    ]
+  },
+  {
+    "nome": "Dipirona",
+    "descricao": "Medicamento amplamente utilizado como analgésico e antitérmico. Atua reduzindo a febre e aliviando dores leves a moderadas.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Gotas, Suspensão oral, Cápsula",
+    "sintomas_indicacao": [
+      "Dor (leve a moderada)",
+      "Febre",
+      "Cólicas"
+    ]
+  },
+  {
+    "nome": "Diprospan (Betametasona)",
+    "descricao": "Corticosteroide injetável de ação prolongada, usado para tratar inflamações, alergias graves e doenças autoimunes.",
+    "categoria": "Referência",
+    "tipo": "Injeção",
+    "sintomas_indicacao": [
+      "Inflamação Severa",
+      "Doenças Reumáticas",
+      "Crises Alérgicas"
+    ]
+  },
+  {
+    "nome": "Enalapril",
+    "descricao": "Inibidor da Enzima Conversora de Angiotensina (IECA), usado para tratar hipertensão e insuficiência cardíaca, protegendo o coração e os rins.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Hipertensão Arterial (Pressão Alta)",
+      "Insuficiência Cardíaca"
+    ]
+  },
+  {
+    "nome": "Espironolactona",
+    "descricao": "Diurético poupador de potássio, também usado para insuficiência cardíaca e hiperaldosteronismo.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Edema (Inchaço)",
+      "Insuficiência Cardíaca",
+      "Hipertensão Arterial"
+    ]
+  },
+  {
+    "nome": "Esomeprazol",
+    "descricao": "Inibidor da bomba de prótons, similar ao Omeprazol e Pantoprazol, usado para reduzir a produção de ácido no estômago.",
+    "categoria": "Genérico",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Azia (Queimação)",
+      "Refluxo Gastroesofágico",
+      "Úlcera Gástrica/Duodenal"
+    ]
+  },
+  {
+    "nome": "Fluconazol",
+    "descricao": "Antifúngico triazólico usado para tratar candidíase e outras infecções fúngicas sistêmicas.",
+    "categoria": "Genérico",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Infecções Fúngicas (Micoses)",
+      "Candidíase (Oral e Vaginal)"
+    ]
+  },
+  {
+    "nome": "Fluoxetina",
+    "descricao": "Antidepressivo da classe dos Inibidores Seletivos da Recaptação de Serotonina (ISRS), usado para depressão, TOC e Transtorno do Pânico. (Controlado C1)",
+    "categoria": "Genérico",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Depressão",
+      "Transtorno Obsessivo-Compulsivo (TOC)",
+      "Bulimia Nervosa"
+    ]
+  },
+  {
+    "nome": "Furosemida",
+    "descricao": "Diurético de alça potente usado para tratar edema (inchaço) e hipertensão arterial, especialmente em casos de retenção hídrica grave.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Injetável",
+    "sintomas_indicacao": [
+      "Edema (Inchaço)",
+      "Hipertensão Arterial (Pressão Alta)",
+      "Insuficiência Cardíaca"
+    ]
+  },
+  {
+    "nome": "Gabapentina",
+    "descricao": "Anticonvulsivante usado para tratar epilepsia e dor neuropática.",
+    "categoria": "Genérico",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Dor Neuropática (Dor no nervo)",
+      "Crises Epilépticas (Convulsões)"
+    ]
+  },
+  {
+    "nome": "Glibenclamida",
+    "descricao": "Sulfonilureia, um hipoglicemiante oral que estimula a liberação de insulina pelo pâncreas.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Hiperglicemia (Diabetes Mellitus Tipo 2)"
+    ]
+  },
+  {
+    "nome": "Hidroclorotiazida",
+    "descricao": "Diurético tiazídico comumente usado em combinação ou sozinho para tratar hipertensão e edema.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Hipertensão Arterial (Pressão Alta)",
+      "Edema (Inchaço)"
+    ]
+  },
+  {
+    "nome": "Hidrocortisona",
+    "descricao": "Corticosteroide de baixa potência, frequentemente usado em cremes e pomadas para inflamações e alergias da pele.",
+    "categoria": "Genérico",
+    "tipo": "Creme, Pomada, Injetável",
+    "sintomas_indicacao": [
+      "Inflamação de Pele (Dermatites)",
+      "Reações Alérgicas Cutâneas"
+    ]
+  },
+  {
+    "nome": "Ibuprofeno",
+    "descricao": "Anti-inflamatório não esteroidal (AINE) com propriedades analgésicas e antitérmicas.",
+    "categoria": "Genérico",
+    "tipo": "Cápsula, Comprimido, Suspensão Oral",
+    "sintomas_indicacao": [
+      "Dor (Leve a moderada)",
+      "Febre",
+      "Inflamação"
+    ]
+  },
+  {
+    "nome": "Insulina Glargina",
+    "descricao": "Insulina de ação prolongada (basal), administrada uma vez ao dia para controle glicêmico.",
+    "categoria": "Referência",
+    "tipo": "Injeção",
+    "sintomas_indicacao": [
+      "Hiperglicemia (Diabetes Mellitus Tipo 1 e 2)"
+    ]
+  },
+  {
+    "nome": "Insulina NPH",
+    "descricao": "Insulina de ação intermediária, usada para controle da glicemia basal e que geralmente requer duas administrações diárias.",
+    "categoria": "Genérico",
+    "tipo": "Injeção",
+    "sintomas_indicacao": [
+      "Hiperglicemia (Diabetes Mellitus Tipo 1 e 2)"
+    ]
+  },
+  {
+    "nome": "Insulina Regular",
+    "descricao": "Insulina de ação curta, usada para controle rápido da glicemia, geralmente antes das refeições.",
+    "categoria": "Genérico",
+    "tipo": "Injeção",
+    "sintomas_indicacao": [
+      "Hiperglicemia Pós-Refeição (Diabetes Mellitus Tipo 1 e 2)"
+    ]
+  },
+  {
+    "nome": "Ivermectina",
+    "descricao": "Antiparasitário usado para tratar escabiose e pediculose (piolhos).",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Escabiose (Sarna)",
+      "Pediculose (Piolhos)",
+      "Infecções por Vermes/Parasitas"
+    ]
+  },
+  {
+    "nome": "Lactulose",
+    "descricao": "Laxante osmótico e usado para tratamento de encefalopatia hepática.",
+    "categoria": "Genérico",
+    "tipo": "Xarope",
+    "sintomas_indicacao": [
+      "Constipação Intestinal (Prisão de ventre)",
+      "Encefalopatia Hepática (Distúrbio Neurológico)"
+    ]
+  },
+  {
+    "nome": "Levofloxacino",
+    "descricao": "Antibiótico de amplo espectro (Fluoroquinolona) usado para infecções respiratórias, urinárias e de pele mais complexas.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Infecções Respiratórias (Pneumonia)",
+      "Infecções Urinárias Complicadas"
+    ]
+  },
+  {
+    "nome": "Levotiroxina Sódica",
+    "descricao": "Hormônio sintético usado para reposição hormonal em casos de hipotireoidismo.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Hipotireoidismo (Sintomas de deficiência hormonal)"
+    ]
+  },
+  {
+    "nome": "Liraglutida",
+    "descricao": "Agonista do receptor GLP-1 usado para Diabetes Tipo 2 e controle de peso, administrado por injeção diária.",
+    "categoria": "Referência",
+    "tipo": "Injeção",
+    "sintomas_indicacao": [
+      "Hiperglicemia (Diabetes Mellitus Tipo 2)",
+      "Sobrepeso/Obesidade"
+    ]
+  },
+  {
+    "nome": "Loratadina",
+    "descricao": "Anti-histamínico (antialérgico) de segunda geração, usado para aliviar sintomas de rinite alérgica e urticária. (Menor sedação que a Lorfeniramina).",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Xarope",
+    "sintomas_indicacao": [
+      "Rinite Alérgica (Coriza, Espirros)",
+      "Urticária (Alergia de Pele)"
+    ]
+  },
+  {
+    "nome": "Lorazepam",
+    "descricao": "Benzodiazepínico com potente ação ansiolítica e sedativa, usado para ansiedade e insônia de curto prazo. (Controlado B1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Ansiedade Aguda",
+      "Insônia",
+      "Crises Epilépticas"
+    ]
+  },
+  {
+    "nome": "Lorfeniramina",
+    "descricao": "Anti-histamínico de primeira geração, usado para tratar sintomas de alergia, mas que causa sonolência.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Sintomas de Alergia (Rinite, Urticária)",
+      "Coriza"
+    ]
+  },
+  {
+    "nome": "Losartana",
+    "descricao": "Medicação usada para tratar a hipertensão arterial e insuficiência cardíaca.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Hipertensão Arterial (Pressão Alta)",
+      "Insuficiência Cardíaca"
+    ]
+  },
+  {
+    "nome": "Mebendazol",
+    "descricao": "Anti-helmíntico de amplo espectro, usado para tratar infestações por vermes intestinais.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Infestação por Vermes Intestinais (Parasitoses)"
+    ]
+  },
+  {
+    "nome": "Meloxicam",
+    "descricao": "Anti-inflamatório não esteroidal (AINE) usado para alívio da dor e inflamação, especialmente em condições crônicas como artrite.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Dor (Crônica)",
+      "Inflamação",
+      "Artrite e Reumatismo"
+    ]
+  },
+  {
+    "nome": "Metformina",
+    "descricao": "Agente antidiabético oral, frequentemente o de primeira escolha para Diabetes Mellitus Tipo 2, agindo na redução da produção de glicose pelo fígado.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Hiperglicemia (Diabetes Mellitus Tipo 2)"
+    ]
+  },
+  {
+    "nome": "Metoclopramida",
+    "descricao": "Agente procinético e antiemético, usado para tratar náuseas, vômitos e problemas de motilidade gástrica.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Gotas",
+    "sintomas_indicacao": [
+      "Náuseas",
+      "Vômitos",
+      "Refluxo Gastroesofágico"
+    ]
+  },
+  {
+    "nome": "Metronidazol",
+    "descricao": "Antibiótico e antiprotozoário usado principalmente para infecções anaeróbicas e parasitoses.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Infecções por Bactérias Anaeróbicas",
+      "Parasitoses (Ex: Giardíase)"
+    ]
+  },
+  {
+    "nome": "Montelucaste",
+    "descricao": "Antagonista do receptor de leucotrieno usado para prevenção e tratamento crônico da asma e rinite alérgica.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido Mastigável",
+    "sintomas_indicacao": [
+      "Sintomas Crônicos da Asma",
+      "Rinite Alérgica (Espirros, Coriza)"
+    ]
+  },
+  {
+    "nome": "Naproxeno",
+    "descricao": "AINE com longa duração de ação, usado para alívio da dor, inflamação e rigidez em condições reumáticas.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Dor (Leve a moderada)",
+      "Inflamação",
+      "Artrite e Doenças Reumáticas"
+    ]
+  },
+  {
+    "nome": "Neosaldina",
+    "descricao": "Combinação de analgésico (Dipirona) e relaxante vascular (Isometepteno), muito eficaz para dores de cabeça tensionais e enxaquecas.",
+    "categoria": "Referência",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Dor de Cabeça (Tensional)",
+      "Enxaqueca",
+      "Cólicas"
+    ]
+  },
+  {
+    "nome": "Nimesulida",
+    "descricao": "Anti-inflamatório não esteroidal (AINE) usado para dor aguda e inflamação, especialmente em casos de dor de garganta e inflamação dentária.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Dor (Aguda)",
+      "Inflamação (Garganta, Dentes)",
+      "Febre"
+    ]
+  },
+  {
+    "nome": "Nitazoxanida",
+    "descricao": "Antiprotozoário e anti-helmíntico de amplo espectro, usado para tratar diversas infecções causadas por vermes e parasitas (ex: Giardíase, Amebíase).",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Suspensão Oral",
+    "sintomas_indicacao": [
+      "Parasitoses (Giardíase, Amebíase)",
+      "Infecções por Vermes"
+    ]
+  },
+  {
+    "nome": "Novalgina (Dipirona)",
+    "descricao": "Marca de referência para a Dipirona, amplamente utilizada como analgésico e antitérmico.",
+    "categoria": "Referência",
+    "tipo": "Comprimido, Gotas, Supositório",
+    "sintomas_indicacao": [
+      "Dor (leve a moderada)",
+      "Febre",
+      "Cólicas"
+    ]
+  },
+  {
+    "nome": "Omeprazol",
+    "descricao": "Inibidor da bomba de prótons usado para reduzir a produção de ácido no estômago.",
+    "categoria": "Genérico",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Azia (Queimação)",
+      "Refluxo Gastroesofágico",
+      "Úlcera Gástrica/Duodenal"
+    ]
+  },
+  {
+    "nome": "Ondansetrona",
+    "descricao": "Antagonista do receptor 5-HT3, altamente eficaz no controle de náuseas e vômitos induzidos por quimioterapia.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Náuseas e Vômitos (pós-Quimioterapia, Pós-Operatório)"
+    ]
+  },
+  {
+    "nome": "Pantoprazol",
+    "descricao": "Inibidor da bomba de prótons, similar ao omeprazol, usado para refluxo e úlceras.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Azia (Queimação)",
+      "Refluxo Gastroesofágico",
+      "Úlcera Gástrica/Duodenal"
+    ]
+  },
+  {
+    "nome": "Paracetamol",
+    "descricao": "Medicamento amplamente utilizado como analgésico e antitérmico. Atua reduzindo a febre e aliviando dores leves a moderadas.",
+    "categoria": "Genérico, Similar, Referência",
+    "tipo": "Comprimido, Gotas, Suspensão oral, Cápsula",
+    "sintomas_indicacao": [
+      "Dor (leve a moderada)",
+      "Febre"
+    ]
+  },
+  {
+    "nome": "Penicilina",
+    "descricao": "Antibiótico beta-lactâmico, usado para tratar infecções causadas por bactérias sensíveis, como infecções de garganta (amigdalite).",
+    "categoria": "Genérico",
+    "tipo": "Injeção, Comprimido",
+    "sintomas_indicacao": [
+      "Infecções Bacterianas (Amigdalite, Erisipela)"
+    ]
+  },
+  {
+    "nome": "Prednisona",
+    "descricao": "Corticosteroide oral potente com efeitos anti-inflamatórios e imunossupressores.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Inflamação (diversas causas)",
+      "Reações Alérgicas Graves",
+      "Doenças Autoimunes"
+    ]
+  },
+  {
+    "nome": "Pregabalina",
+    "descricao": "Usada para dor neuropática, fibromialgia e como adjuvante em convulsões parciais. (Controlado C1)",
+    "categoria": "Genérico",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Dor Neuropática",
+      "Fibromialgia (Dor crônica difusa)",
+      "Crises Epilépticas (Convulsões)"
+    ]
+  },
+  {
+    "nome": "Propranolol",
+    "descricao": "Beta-bloqueador usado para hipertensão, angina, arritmias e profilaxia de enxaqueca.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Hipertensão Arterial (Pressão Alta)",
+      "Angina (Dor no peito)",
+      "Enxaqueca (Prevenção)"
+    ]
+  },
+  {
+    "nome": "Quetiapina",
+    "descricao": "Antipsicótico atípico usado para esquizofrenia, transtorno bipolar e, em doses baixas, para insônia.",
+    "categoria": "Similar",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Esquizofrenia",
+      "Transtorno Bipolar (Oscilações de humor)",
+      "Insônia (em doses baixas)"
+    ]
+  },
+  {
+    "nome": "Ramipril",
+    "descricao": "Inibidor da Enzima Conversora de Angiotensina (IECA), usado para hipertensão e proteção cardíaca.",
+    "categoria": "Similar",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Hipertensão Arterial (Pressão Alta)",
+      "Insuficiência Cardíaca",
+      "Pós-Infarto"
+    ]
+  },
+  {
+    "nome": "Ranitidina",
+    "descricao": "Antagonista do receptor H2 que reduz a produção de ácido estomacal, usado para azia, refluxo e úlceras. (Nota: Muitas vezes retirado do mercado por segurança).",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Xarope",
+    "sintomas_indicacao": [
+      "Azia",
+      "Refluxo Gastroesofágico",
+      "Úlcera Gástrica"
+    ]
+  },
+  {
+    "nome": "Rivotril (Clonazepam)",
+    "descricao": "Marca de referência do Clonazepam, utilizado como ansiolítico e anticonvulsivante.",
+    "categoria": "Referência",
+    "tipo": "Comprimido, Gotas",
+    "sintomas_indicacao": [
+      "Transtornos de Ansiedade",
+      "Crises Epilépticas (Convulsões)",
+      "Transtorno do Pânico"
+    ]
+  },
+  {
+    "nome": "Salbutamol",
+    "descricao": "Broncodilatador de curta ação usado para alívio imediato dos sintomas da asma e DPOC.",
+    "categoria": "Genérico",
+    "tipo": "Aerossol",
+    "sintomas_indicacao": [
+      "Crise de Asma (Falta de ar, Chiado)",
+      "Broncoespasmo"
+    ]
+  },
+  {
+    "nome": "Sertralina",
+    "descricao": "Antidepressivo da classe dos Inibidores Seletivos da Recaptação de Serotonina (ISRS), usado para depressão e ansiedade. (Controlado C1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Depressão",
+      "Transtornos de Ansiedade",
+      "Transtorno Obsessivo-Compulsivo (TOC)"
+    ]
+  },
+  {
+    "nome": "Sinvastatina",
+    "descricao": "Usada para reduzir os níveis elevados de colesterol (LDL) e triglicerídeos no sangue.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Colesterol Alto (Hipercolesterolemia)",
+      "Triglicerídeos Elevados"
+    ]
+  },
+  {
+    "nome": "Tadalafila",
+    "descricao": "Inibidor da fosfodiesterase tipo 5 (PDE5), usado para disfunção erétil e hiperplasia prostática benigna.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Disfunção Erétil",
+      "Sintomas da Hiperplasia Prostática Benigna"
+    ]
+  },
+  {
+    "nome": "Tramadol",
+    "descricao": "Analgésico de ação central com mecanismo opioide e inibidor da recaptação de monoaminas, usado para dor moderada a grave.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido, Cápsula, Injetável",
+    "sintomas_indicacao": [
+      "Dor (Moderada a grave)"
+    ]
+  },
+  {
+    "nome": "Trazodona",
+    "descricao": "Antidepressivo com forte ação sedativa, usado principalmente para tratar insônia e depressão associada. (Controlado C1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Insônia",
+      "Depressão"
+    ]
+  },
+  {
+    "nome": "Tylex (Paracetamol + Codeína)",
+    "descricao": "Analgésico combinado, usado para dor moderada. A codeína é um opioide fraco. (Controlado C1)",
+    "categoria": "Referência",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Dor (Moderada)",
+      "Dor de Cabeça (Severa)"
+    ]
+  },
+  {
+    "nome": "Venlafaxina",
+    "descricao": "Antidepressivo Inibidor da Recaptação de Serotonina e Norepinefrina (IRSN).",
+    "categoria": "Similar",
+    "tipo": "Cápsula",
+    "sintomas_indicacao": [
+      "Depressão",
+      "Ansiedade Generalizada",
+      "Transtorno do Pânico"
+    ]
+  },
+  {
+    "nome": "Warfarina",
+    "descricao": "Anticoagulante oral usado para prevenir a formação de coágulos (trombose e embolia).",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Risco de Formação de Coágulos (Trombose, Embolia)"
+    ]
+  },
+  {
+    "nome": "Xalacom",
+    "descricao": "Colírio utilizado para tratamento de glaucoma e hipertensão ocular. Combina latanoprosta e timolol para reduzir a pressão intraocular.",
+    "categoria": "Referência",
+    "tipo": "Colírio",
+    "sintomas_indicacao": [
+      "Glaucoma (pressão alta nos olhos)",
+      "Hipertensão Ocular"
+    ]
+  },
+  {
+    "nome": "Zolpidem",
+    "descricao": "Hipnótico não benzodiazepínico, usado para o tratamento de curto prazo da insônia. (Controlado B1)",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Insônia (Dificuldade para dormir)"
+    ]
+  },
+  {
+    "nome": "Ácido Fólico",
+    "descricao": "Vitamina B9, essencial para a síntese de DNA e prevenção de defeitos do tubo neural na gestação.",
+    "categoria": "Genérico",
+    "tipo": "Comprimido",
+    "sintomas_indicacao": [
+      "Anemia por Deficiência de Folato",
+      "Prevenção de Defeitos do Tubo Neural (na gravidez)"
+    ]
+  }
+]

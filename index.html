@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <script src="social.js" defer></script>
+    <title>Base de conhecimento</title>
+</head>
+<body>
+    <header>
+        <h1>HelpMed <i class="bi bi-capsule"></i></h1>
+        <p>Tá sentindo algum sintoma que está te incomodando? Não se preocupe! Aqui você pode buscar informações sobre medicamentos que podem te ajudar.</p>
+        
+        
+    </header>
+
+   
+        <section class="card-container">
+            <div> <input type="text" placeholder="Digite um medicamento ou sintoma...">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+            </div>
+            <div class="retencao">
+                <ul>
+                <li class="generico1">
+                    Genérico
+                </li>
+                <li class="similar1">
+                    Similar
+                </li>
+                <li class="referencia1">
+                    Referência
+                </li>
+            </ul>
+            </div>
+         
+        </section>
+        
+        <main class="conteudo">
+        
+        <!-- LISTA ESQUERDA -->
+        <aside class="lista-esquerda">
+            <h2>Medicamentos</h2>
+<ul>
+<li> AAS Infantil (Ácido Acetilsalicílico)<li>
+<li>Aerolin (Salbutamol)</li>
+<li>Allegra (Fexofenadina)</li>
+<li>AirClara (Budesonida)</li>
+<li>Amitriptilina</li>
+<li>Amoxicilina</li>
+<li>Atenolol</li>
+<li>Atorvastatina</li>
+<li>Azitromicina</li>
+<li>Bactrim (Sulfametoxazol + Trimetoprima)</li>
+<li>Bromoprida</li>
+<li>Bupropiona</li>
+<li>Buscopan (Butilbrometo de Escopolamina)</li>
+<li>Cetirizina</li>
+<li>Cetoprofeno</li>
+<li>Ciprofloxacino</li>
+<li>Citalopram</li>
+<li>Clavulin (Amoxicilina + Clavulanato)</li>
+<li>Clonazepam</li>
+<li>Codeína</li>
+<li>Dexametasona</li>
+<li>Diazepam</li>
+<li>Diclofenaco</li>
+<li>Digoxina</li>
+<li>Dipirona (Novalgina)</li>
+<li>Diprospan (Betametasona)</li>
+<li>Enalapril</li>
+<li>Esomeprazol</li>
+<li>Fluoxetina</li>
+<li>Furosemida</li>
+<li>Glibenclamida</li>
+<li>Hidroclorotiazida</li>
+<li>Hidrocortisona</li>
+<li>Ibuprofeno</li>
+<li>Insulina NPH</li>
+<li>Insulina Regular</li>
+<li>Levofloxacino</li>
+<li>Loratadina</li>
+<li>Lorazepam</li>
+<li>Losartana</li>
+<li>Meloxicam</li>
+<li>Metformina</li>
+<li>Metoclopramida</li>
+<li>Naproxeno</li>
+<li>Neosaldina (Dipirona + Isometepteno + Cafeína)</li>
+<li>Nimesulida</li>
+<li>Nitazoxanida</li>
+<li>Novalgina (Dipirona)</li>
+<li>Omeprazol</li>
+<li>Pantoprazol</li>
+<li>Paracetamol</li>
+<li>Penicilina</li>
+<li>Prednisona</li>
+<li>Propranolol</li>
+<li>Ranitidina</li>
+<li>Sertralina</li>
+<li>Sinvastatina</li>
+<li>Tramadol</li>
+<li>Trazodona</li>
+</li>Tylex (Paracetamol + Codeína)</li>
+            </ul>
+        </aside>
+
+        <!-- RESULTADOS -->
+        <section class="resultados">
+            <h2>Resultados</h2>
+
+          
+            <!-- <div class="card-item">
+                <h3>Nome do Medicamento</h3>
+                <p class="descricao">Aqui vai a descrição do medicamento...</p>
+                <p class="categoria">Informação adicional 1...</p>
+                <p class="tipo">Informação adicional 2...</p>
+                <p class="categoria">Informação adicional 1...</p>
+                <p class="sintomas_indicacao">sintomas_indicacao</p>
+            </div> -->
+
+        </section>
+
+        <!-- LISTA DIREITA (FILTROS) -->
+        <aside class="lista-direita">
+            <h2>Sintomas disponíveis</h2>
+            <ul class="sintoma-list">
+        <li>Anemia por Deficiência de Folato</li>
+        <li>Angina (Dor no peito)</li>
+        <li>Ansiedade Generalizada</li>
+        <li>Arritmias Cardíacas</li>
+        <li>Artrite e Doenças Reumáticas</li>
+        <li>Azia (Queimação)</li>
+        <li>Broncoespasmo</li>
+        <li>Candidíase (Oral e Vaginal)</li>
+        <li>Colesterol Alto (Hipercolesterolemia)</li>
+        <li>Constipação Intestinal (Prisão de ventre)</li>
+        <li>Cólicas</li>
+        <li>Coriza</li>
+        <li>Crise de Asma (Falta de ar, Chiado)</li>
+        <li>Crises Epilépticas (Convulsões)</li>
+        <li>Deficiência de Vitamina D</li>
+        <li>Depressão</li>
+        <li>Disfunção Erétil</li>
+        <li>Doenças Autoimunes</li>
+        <li>Dor (leve a moderada)</li>
+        <li>Dor (Moderada a grave)</li>
+        <li>Dor Neuropática (Dor no nervo)</li>
+        <li>Dor Neuropática</li>
+        <li>Edema (Inchaço)</li>
+        <li>Edema Cerebral</li>
+        <li>Encefalopatia Hepática (Distúrbio Neurológico)</li>
+        <li>Enxaqueca (Prevenção)</li>
+        <li>Escabiose (Sarna)</li>
+        <li>Esquizofrenia</li>
+        <li>Febre</li>
+        <li>Fibromialgia (Dor crônica difusa)</li>
+        <li>Glaucoma (pressão alta nos olhos)</li>
+        <li>Hiperglicemia (Diabetes Mellitus Tipo 2)</li>
+        <li>Hipertensão Arterial (Pressão Alta)</li>
+        <li>Hipertensão Ocular</li>
+        <li>Hipotireoidismo (Sintomas de deficiência hormonal)</li>
+        <li>Infecções Bacterianas (Otite, Sinusite, Amigdalite, Infecções Respiratórias)</li>
+        <li>Infecções Bacterianas (Pele, Tecidos Moles, Ginecológicas, Odontológicas)</li>
+        <li>Infecções Bacterianas (principalmente Urinárias, Respiratórias, Gastrointestinais)</li>
+        <li>Infecções Bacterianas (Sinusite, Amigdalite, Pneumonia, Infecções de Pele)</li>
+        <li>Infecções Bacterianas Resistentes</li>
+        <li>Infecções Fúngicas (Micoses)</li>
+        <li>Infecções por Bactérias Anaeróbicas</li>
+        <li>Infecções por Vermes/Parasitas</li>
+        <li>Infestação por Vermes Intestinais (Parasitoses)</li>
+        <li>Inflamação</li>
+        <li>Inflamação Aguda</li>
+        <li>Inflamação Crônica da Asma</li>
+        <li>Inflamação (diversas causas)</li>
+        <li>Insônia (Dificuldade para dormir)</li>
+        <li>Insuficiência Cardíaca</li>
+        <li>Insuficiência Cardíaca Congestiva (Falta de ar, Edema)</li>
+        <li>Náuseas</li>
+        <li>Náuseas e Vômitos (pós-Quimioterapia, Pós-Operatório)</li>
+        <li>Parasitoses (Ex: Giardíase)</li>
+        <li>Pediculose (Piolhos)</li>
+        <li>Pólipo Nasal</li>
+        <li>Pós-Infarto</li>
+        <li>Prevenção de Defeitos do Tubo Neural (na gravidez)</li>
+        <li>Prevenção de eventos cardiovasculares (Infarto, AVC)</li>
+        <li>Reações Alérgicas Graves</li>
+        <li>Refluxo Gastroesofágico</li>
+        <li>Rinite (Esporros, Coriza)</li>
+        <li>Rinite Alérgica (Espirros, Coriza)</li>
+        <li>Risco de Formação de Coágulos (Trombose, Embolia)</li>
+        <li>Sintomas Crônicos da Asma</li>
+        <li>Sintomas da Hiperplasia Prostática Benigna</li>
+        <li>Sintomas de Alergia (Rinite, Urticária)</li>
+        <li>Sobrepeso/Obesidade</li>
+        <li>Tosse Seca Persistente</li>
+        <li>Transtorno Bipolar (Oscilações de humor)</li>
+        <li>Transtorno do Pânico</li>
+        <li>Transtorno Obsessivo-Compulsivo (TOC)</li>
+        <li>Transtornos de Ansiedade</li>
+        <li>Triglicerídeos Elevados</li>
+        <li>Úlcera Gástrica/Duodenal</li>
+        <li>Vômitos</li>
+    </ul>
+        </aside>
+
+    </main>
+
+    <footer class="social" id="social">
+    <h1 class="texto-habilidade efeito-redes"> <span>Clique abaixo para conferir minhas</span> Redes Sociais <span>.</span></h1>
+    <ul class="menu efeito-menu">
+        <div class="menuToggle">
+          <i class="fa-solid fa-plus"></i>
+        </div>
+        <li style="--i: 0; --clr: #008080">
+          <a href="https://wa.me/5581998080374" target="_blank">
+            <i class="bi bi-whatsapp"></i>
+  
+          </a>
+        </li>
+        <li style="--i: 1; --clr: #fff">
+          <a href="mailto:notreevogeid@gmail.com" target="_blank">
+            <i class="fa-regular fa-envelope-open"></i>
+          </a>
+        </li>
+        <li style="--i: 3; --clr: #008080">
+          <a href="https://github.com/DiegoNotreve" target="_blank">
+            <i class="bi bi-github"></i>
+          </a>
+        </li>
+        <li style="--i: 4; --clr: #fff">
+          <a href="https://www.linkedin.com/in/everton-diego-163b49194/" target="_blank">
+            <i class="bi bi-linkedin"></i>
+          </a>
+        </li>
+        <li style="--i: 5; --clr: #008080">
+          <a href="https://www.instagram.com/diegonotreve/" target="_blank">
+            <i class="bi bi-instagram"></i>
+            
+          </a>
+        </li>
+        <li style="--i: 7; --clr: #fff">
+          <a href="#">
+            <i class="bi bi-facebook"></i>
+          </a>
+        </li>
+      </ul>
+
+
+      <div class="botoes-redes">
+      <ul>
+        <li>Gmail</li>
+        <li>Github</li>
+        <li>Linkedin</li>
+        <li>Instagram</li>
+        <li>Facebook</li>
+        <li>WhatsApp</li>
+      </ul>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
