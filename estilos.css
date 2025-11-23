@@ -22,6 +22,10 @@
     --sombra-card: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
+html{
+    scroll-behavior: smooth;
+}
+
 body {
     background-image: url('https://www.hivecloud.com.br/wp-content/uploads/2021/04/transporte-de-medicamentos-hivecloud-scaled.jpg');
     background-size: cover;
@@ -35,14 +39,19 @@ body {
     align-items: center;
     min-height: 100vh;
 }
+
+
 header {
-    /* MUDANÇAS AQUI */
-    background-color: var(--cor-primaria); /* Usa o novo Verde Esmeralda */
-    color: white; /* Mantido branco para alto contraste */
+    /* ... (outras propriedades mantidas) ... */
     width: 100%;
-    padding: 30px 20px;
+    padding: 30px 10px;
     text-align: center;
     box-shadow: var(--sombra-card);
+    background-color: #008080;
+    /* ADICIONE display: flex E flex-direction: column AQUI */
+    display: flex;
+    flex-direction: column; 
+    align-items: center; /* Centraliza horizontalmente o conteúdo do bloco */
 }
 
 header h1 {
@@ -50,6 +59,7 @@ header h1 {
     margin: 0 0 5px 0;
     font-weight: 600;
     font-family: "Poppins", sans-serif;
+    color: #fff;
 }
 
 header h1 i {
@@ -57,8 +67,30 @@ header h1 i {
 }
 
 header p {
-    margin: 5px 0;
     font-size: 1.1em;
+    color: #fff;
+}
+
+header a {
+    /* MUDANÇAS AQUI */
+    text-align: center;
+    font-size: 1.2em;
+    color: #008080;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 5px 15px;
+    text-decoration: none;
+    
+    /* ESSENCIAL: Garante que o link ocupe sua própria linha */
+    display: block; 
+    
+    /* Garante que o link não se espalhe por toda a largura */
+    width: fit-content; 
+    
+    /* Adiciona um espaço acima do link para separá-lo do parágrafo */
+    margin-top: 15px; 
+    
+    cursor: pointer;
 }
 
 /* Seção de Busca e Retenção */
@@ -115,6 +147,8 @@ input[type="text"]:focus {
 #botao-busca:active {
     transform: scale(0.98);
 }
+
+
 
 /* Estilização da Legenda (Retenção) */
 .retencao {
